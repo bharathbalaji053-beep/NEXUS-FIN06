@@ -1,0 +1,16 @@
+NEXUS FIN06 — START HERE
+
+1. Install Python 3.10+.
+2. Extract this ZIP.
+3. Open the nexus_fin06 folder in VS Code.
+4. Open Terminal and run:
+
+   py -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+   uvicorn app.main:app --reload
+
+5. Open http://127.0.0.1:8000
+
+The website uses synthetic demonstration data only. No real bank systems are connected.
+For deployment, testing and product limitations, read README.md.
